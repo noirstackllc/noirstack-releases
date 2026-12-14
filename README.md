@@ -7,7 +7,7 @@ distributed.
 
 **Noir Browser 1.0.2 — Windows x64 developer preview**
 
-- [GitHub Releases](https://github.com/noirstackllc/noir-releases/releases)
+- [GitHub Releases](https://github.com/noirstackllc/noirstack-releases/releases)
 
 Download `noir-1.0.2-win-x64.zip` from the latest release.
 
@@ -65,3 +65,4 @@ Support: `info@noirstack.com`
 Privacy: `privacy@noirstack.com`
 
 Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved.
+
