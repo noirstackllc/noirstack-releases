@@ -1,3 +1,18 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "noir-explorer",
+      "name": "Noir Browser",
+      "version": "1.0.2",
+      "channel": "windows-preview",
+      "date": "2026-12-13",
+      "status": "Preview",
+      "release_url": "https://github.com/noirstackllc/noir-explorer/releases/tag/v1.0.2-windows-preview",
+      "pypi_url": null,
+      "checksum": "sha256:4d6b91420b63e47b8efafc1634f4e916d26413e32b50802c42a566e8609ec8ca",
+      "source_visibility": "private",
+      "support_url": "https://noirstack.com/noir",
+      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
+    }
+  ]
 }
