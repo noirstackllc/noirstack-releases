@@ -1,0 +1,9 @@
+Noir Explorer
+=============
+
+Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved.
+
+Noir Explorer includes Microsoft WebView2 SDK and runtime notices under
+third_party/webview2/. Tor Browser is a separate product from The Tor Project
+and is not bundled with Noir. See docs/TRADEMARKS.md and
+THIRD_PARTY_NOTICES.md.
