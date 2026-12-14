@@ -1,52 +1,35 @@
-# Noir Browser releases
+# Noir Stack Releases
 
-Signed, binary-only builds of Noir Browser. The source is proprietary and is not
-distributed.
+Public release index for Noir Stack products and tools.
 
-## Download
+This repository holds release metadata only. Binaries, wheels, installers, and
+release notes stay with each product or package registry.
 
-**Noir Browser 1.0.2 — Windows x64 developer preview**
+- Machine-readable index: [releases.json](releases.json)
+- Website: [noirstack.com/releases](https://noirstack.com/releases)
 
-- [GitHub Releases](https://github.com/noirstackllc/noirstack-releases/releases)
+## Current releases
 
-Download `noir-1.0.2-win-x64.zip` from the latest release.
+| Product | Version | Channel | Date | Release | Source |
+|---|---|---|---|---|---|
+| Noir Browser | 1.0.2 | windows-preview | 2026-12-13 | [GitHub Release](https://github.com/noirstackllc/noir-explorer/releases/tag/v1.0.2-windows-preview) | Private |
+| Sondrix | 0.1.3 | pypi | 2026-12-14 | [PyPI](https://pypi.org/project/sondrix/0.1.3/) | [GitHub](https://github.com/noirstackllc/sondrix) · [GitLab](https://git.noirstack.com/noirstackllc/sondrix) |
+| MetaSleuth | 0.1.4 | pypi | 2026-12-14 | [PyPI](https://pypi.org/project/metasleuth-osint/0.1.4/) | [GitHub](https://github.com/noirstackllc/metasleuth) · [GitLab](https://git.noirstack.com/noirstackllc/metasleuth) |
+| HeaderHawk | 0.1.4 | pypi | 2026-12-14 | [PyPI](https://pypi.org/project/headerhawk-auditor/0.1.4/) | [GitHub](https://github.com/noirstackllc/headerHawk) · [GitLab](https://git.noirstack.com/noirstackllc/headerhawk) |
+| ReconKit | 0.2.5 | pypi | 2026-12-14 | [PyPI](https://pypi.org/project/reconkit/0.2.5/) | [GitHub](https://github.com/noirstackllc/reconkit) · [GitLab](https://git.noirstack.com/noirstackllc/reconkit) |
+| IOCForge | 0.1.4 | pypi | 2026-12-14 | [PyPI](https://pypi.org/project/iocforge-cli/0.1.4/) | [GitHub](https://github.com/noirstackllc/iocforge) · [GitLab](https://git.noirstack.com/noirstackllc/iocforge) |
 
-| | |
-|---|---|
-| Version | 1.0.2 |
-| Platform | Windows 10/11 x64 + Microsoft WebView2 Runtime |
-| Publisher | `CN=Noir Stack LLC, O=Noir Stack LLC, L=Manassas, S=Virginia, C=US` |
-| SHA-256 | `4d6b91420b63e47b8efafc1634f4e916d26413e32b50802c42a566e8609ec8ca` |
-| Timestamp | Microsoft Public RSA Time Stamping Authority |
-
-The ZIP container is not Authenticode-signed. The application and installer
-inside are signed, timestamped, and verified. See [verification.md](verification.md).
-
-## Verify before running
+For PyPI entries, `checksum` in `releases.json` is the SHA-256 of the published
+wheel. Python packages can be installed directly from PyPI, for example:
 
 ```powershell
-Get-FileHash .\noir-1.0.2-win-x64.zip -Algorithm SHA256
-Expand-Archive .\noir-1.0.2-win-x64.zip -DestinationPath .\noir-verify
-Get-AuthenticodeSignature .\noir-verify\NoirSetup-1.0.2.exe |
-  Select-Object Status, SignerCertificate, TimeStamperCertificate
-signtool verify /pa /all /v /tw .\noir-verify\NoirSetup-1.0.2.exe
+python -m pip install sondrix==0.1.3
 ```
 
-Extract the portable ZIP and verify `NoirBrowser.exe` the same way.
+## Noir Browser preview documents
 
-## Developer preview limitations
-
-- Not production-qualified; no independent browser security review yet.
-- No clean Windows VM qualification yet.
-- No automatic application updater; check the latest release.
-- Tor Browser is separate; Noir does not route ordinary tabs through Tor.
-- Local history, favorites, settings, and session files are plaintext JSON.
-- The iPhone app is not part of this Windows release.
-
-Use at your own risk. Do not treat this as a security-maintained production
-browser.
-
-## Documents
+The existing Noir Browser 1.0.2 developer-preview documents are retained in this
+repository:
 
 - [Release notes](release-notes.md)
 - [Verification](verification.md)
@@ -60,9 +43,11 @@ browser.
 - [Update policy](docs/update-policy.md)
 - [Trademarks](docs/trademarks.md)
 
+The signed Noir Browser binary and its verification record are published from
+[noirstackllc/noir-explorer](https://github.com/noirstackllc/noir-explorer/releases/tag/v1.0.2-windows-preview).
+
 Security reports: `security@noirstack.com`  
 Support: `info@noirstack.com`  
 Privacy: `privacy@noirstack.com`
 
 Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved.
-
