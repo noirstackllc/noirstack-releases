@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "id": "synarch-libreoffice-kit",
+      "name": "Synarch LibreOffice Kit",
+      "version": "0.2.6",
+      "channel": "npm",
+      "date": "2026-12-16",
+      "status": "Stable",
+      "release_url": "https://github.com/noirstackllc/synarch-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.6",
+      "pypi_url": null,
+      "checksum": "sha256:e7c7e23c22e2b11c6471a5a136f18dee66186a7e3d065d2f48191204ea9ae7f2",
+      "source_visibility": "public",
+      "support_url": "https://github.com/noirstackllc/synarch-libreoffice-kit/issues",
+      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
+    },
+    {
       "id": "noir-explorer",
       "name": "Noir Browser",
       "version": "1.0.2",

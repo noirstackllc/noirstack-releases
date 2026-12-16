@@ -18,6 +18,7 @@ release notes stay with each product or package registry.
 | HeaderHawk | 0.1.4 | pypi | Stable | 2026-12-14 | [PyPI](https://pypi.org/project/headerhawk-auditor/0.1.4/) | [GitHub](https://github.com/noirstackllc/headerHawk) · [GitLab](https://git.noirstack.com/noirstackllc/headerhawk) |
 | ReconKit | 0.2.5 | pypi | Stable | 2026-12-14 | [PyPI](https://pypi.org/project/reconkit/0.2.5/) | [GitHub](https://github.com/noirstackllc/reconkit) · [GitLab](https://git.noirstack.com/noirstackllc/reconkit) |
 | IOCForge | 0.1.4 | pypi | Stable | 2026-12-14 | [PyPI](https://pypi.org/project/iocforge-cli/0.1.4/) | [GitHub](https://github.com/noirstackllc/iocforge) · [GitLab](https://git.noirstack.com/noirstackllc/iocforge) |
+| Synarch LibreOffice Kit | 0.2.6 | npm | Stable | 2026-12-16 | [GitHub Release](https://github.com/noirstackllc/synarch-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.6) · [npm](https://www.npmjs.com/package/@synarch-ai/libreoffice-kit) | [GitHub](https://github.com/noirstackllc/synarch-libreoffice-kit) · [GitLab](https://git.noirstack.com/noirstackllc/synarch-libreoffice-kit) |
 
 For PyPI entries, `checksum` in `releases.json` is the SHA-256 of the published
 wheel. Python packages can be installed directly from PyPI, for example:
