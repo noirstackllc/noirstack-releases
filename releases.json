@@ -1,20 +1,6 @@
 {
   "products": [
     {
-      "id": "synarch-libreoffice-kit",
-      "name": "Synarch LibreOffice Kit",
-      "version": "0.2.6",
-      "channel": "npm",
-      "date": "2026-12-16",
-      "status": "Stable",
-      "release_url": "https://github.com/noirstackllc/synarch-libreoffice-kit/releases/tag/libreoffice-kit-v0.2.6",
-      "pypi_url": null,
-      "checksum": "sha256:e7c7e23c22e2b11c6471a5a136f18dee66186a7e3d065d2f48191204ea9ae7f2",
-      "source_visibility": "public",
-      "support_url": "https://github.com/noirstackllc/synarch-libreoffice-kit/issues",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
       "id": "noir-explorer",
       "name": "Noir Browser",
       "version": "1.0.2",
@@ -26,76 +12,6 @@
       "checksum": "sha256:4d6b91420b63e47b8efafc1634f4e916d26413e32b50802c42a566e8609ec8ca",
       "source_visibility": "private",
       "support_url": "https://noirstack.com/noir",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
-      "id": "sondrix",
-      "name": "Sondrix",
-      "version": "0.1.3",
-      "channel": "pypi",
-      "date": "2026-12-14",
-      "status": "Stable",
-      "release_url": "https://pypi.org/project/sondrix/0.1.3/",
-      "pypi_url": "https://pypi.org/project/sondrix/",
-      "checksum": "sha256:91000b4cdffa5d4e8af0a725695dc00a30434abca3f4ceb6e8f1ec807fb48383",
-      "source_visibility": "public",
-      "support_url": "https://noirstack.com/products/sondrix",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
-      "id": "metasleuth",
-      "name": "MetaSleuth",
-      "version": "0.1.4",
-      "channel": "pypi",
-      "date": "2026-12-14",
-      "status": "Stable",
-      "release_url": "https://pypi.org/project/metasleuth-osint/0.1.4/",
-      "pypi_url": "https://pypi.org/project/metasleuth-osint/",
-      "checksum": "sha256:1616fc77a024abb131550e9e45c84756bde11c892cc6b1d0ffd4788beb337866",
-      "source_visibility": "public",
-      "support_url": "https://noirstack.com/products/metasleuth",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
-      "id": "headerhawk",
-      "name": "HeaderHawk",
-      "version": "0.1.4",
-      "channel": "pypi",
-      "date": "2026-12-14",
-      "status": "Stable",
-      "release_url": "https://pypi.org/project/headerhawk-auditor/0.1.4/",
-      "pypi_url": "https://pypi.org/project/headerhawk-auditor/",
-      "checksum": "sha256:147834e1cce6867e42f8837d866f54f68722981c7739c8520a3db52fb19df01c",
-      "source_visibility": "public",
-      "support_url": "https://noirstack.com/products/headerhawk",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
-      "id": "reconkit",
-      "name": "ReconKit",
-      "version": "0.2.5",
-      "channel": "pypi",
-      "date": "2026-12-14",
-      "status": "Stable",
-      "release_url": "https://pypi.org/project/reconkit/0.2.5/",
-      "pypi_url": "https://pypi.org/project/reconkit/",
-      "checksum": "sha256:5119f3969174f326b8cfe7f8a7a1719bcc396de83755abedbae5b354bc85b6e0",
-      "source_visibility": "public",
-      "support_url": "https://noirstack.com/products/reconkit",
-      "security_url": "https://noirstack.com/security-vulnerability-disclosure"
-    },
-    {
-      "id": "iocforge",
-      "name": "IOCForge",
-      "version": "0.1.4",
-      "channel": "pypi",
-      "date": "2026-12-14",
-      "status": "Stable",
-      "release_url": "https://pypi.org/project/iocforge-cli/0.1.4/",
-      "pypi_url": "https://pypi.org/project/iocforge-cli/",
-      "checksum": "sha256:1690a33ea9a3d672121c6548b67f48948705b81f48283c4ac0337836c188ebbf",
-      "source_visibility": "public",
-      "support_url": "https://noirstack.com/products/iocforge",
       "security_url": "https://noirstack.com/security-vulnerability-disclosure"
     }
   ],
