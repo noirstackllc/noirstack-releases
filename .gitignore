@@ -1,0 +1,16 @@
+# Release binaries are uploaded as release assets, not committed.
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.exe
+*.pdb
+.env
+.env.*
+*.pem
+*.pfx
+*.p12
+*.key
+*.cer
+*.crt
+/.noirstack/local/
